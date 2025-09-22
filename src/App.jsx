@@ -1,14 +1,24 @@
 import React from 'react'
+import googleLogo from './assets/google.svg';
+import mailLogo from './assets/mail.svg';
+import lockLogo from './assets/lock.svg';
+import SocialLogin from './components/SocialLogin';
+import InputField from './components/InputField';
 
 const App = () => {
   return (
     <div className='login-container'>
       <h2 className='form-title'>Login in with</h2>
-      <div className='social-login'>
-        <button className='social-button'>
-          <img className='social-icon' src="" alt="" />
-        </button>
-      </div>
+      <SocialLogin/>
+      <p className="separator"><span>or</span></p>
+      <form action="#" className="login-form">
+       
+        <InputField type='email' placeholder='Email Address' icon='mail'/>
+        <InputField type='password' placeholder='Password' icon='lock'/>
+        <a href='#' className='forgot-pass-link'>Forgot Password?</a>
+        <button className='login-button'>Log in</button>
+      </form>
+      <p className='signup-text'>Don&apos;t have an account?<a href='#'>Signup now</a></p>
     </div>
     
   )
